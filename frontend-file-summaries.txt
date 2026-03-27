@@ -1,0 +1,15 @@
+{
+  "frontend/src/index.css": "Custom CSS with OKLCH color system featuring dark background with golden/saffron highlights, includes animations for floating logo, pulsing red bindi, and fade-in effects for spiritual aesthetic.",
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, theme provider configuration, and route definitions for all pages (Home, Products, Product Detail, About, Contact).",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component that provides consistent structure with header, main content area, and footer across all pages.",
+  "frontend/src/components/Header.tsx": "Responsive navigation header with animated Janam logo in Devanagari, English menu items (Home, Products, About Us, Contact), and mobile menu support.",
+  "frontend/src/components/Footer.tsx": "Footer component with English text, brand information (keeping जनम logo in Devanagari), quick links, social media icons, and attribution to caffeine.ai with heart icon.",
+  "frontend/src/pages/HomePage.tsx": "Homepage featuring large animated Janam logo with floating and bindi pulse effects, hero section with English content, feature highlights, and featured product showcase with spiritual saffron/gold gradient design.",
+  "frontend/src/pages/ProductsPage.tsx": "Product listing page displaying all available rudraksha products in English with responsive grid, loading states, error handling, and type-safe navigation to product details.",
+  "frontend/src/pages/ProductDetailPage.tsx": "Detailed product view page in English showing product image, description, pricing, features, and COD information with call-to-action to contact for ordering.",
+  "frontend/src/pages/AboutPage.tsx": "About page in English describing Janam's mission, values (Authenticity, Quality, Trust), story, and brand philosophy with spiritual-themed content sections.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page in English with phone, email, location information, business hours, order process steps, and direct contact action buttons.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching all products and individual product details from the backend with proper loading and error states.",
+  "frontend/src/components/JanamLogo.tsx": "Animated logo component displaying \"जनम\" in Devanagari script with white text, red pulsing bindi, floating animation, and fade-in effect on load; supports multiple sizes.",
+  "frontend/index.html": "HTML entry point with English language attribute and Google Fonts preload for Noto Sans Devanagari and Hind font families (kept for the जनम logo rendering)."
+}
